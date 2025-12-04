@@ -1,0 +1,5 @@
+{
+  "name": "web p2p",
+  "description": "A professional tool to calculate P2P transaction profits, losses, and yield percentages for MXN/USDT pairs, featuring AI-powered trade analysis.",
+  "requestFramePermissions": []
+}
